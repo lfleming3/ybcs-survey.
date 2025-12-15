@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YouthBuild Collaborative of Southern California: Data Practices Pre-Survey</title>
+  <style>
+    body{font-family: Arial, sans-serif; line-height:1.5; margin:20px;}
+    h1,h2{margin-top:1.2em;}
+    fieldset{border:1px solid #ccc; padding:12px; margin:12px 0;}
+    legend{font-weight:bold;}
+    .row{display:flex; flex-wrap:wrap; gap:12px;}
+    .row > label{min-width:240px;}
+    .matrix-item{margin-bottom:10px;}
+    .matrix-label{font-weight:600; display:block;}
+  </style>
+</head>
+<body>
+  <h1>YouthBuild Collaborative of Southern California: Data Practices Pre-Survey</h1>
+  <p><strong>Purpose:</strong> This pre-survey is designed to understand the current intake, demographic, workforce, and outcomes data collected across Southern California YouthBuild programs. The goal is to create a unified, equitable, culturally responsive data framework for the Collaborative beginning in December 2025 through February 2026. This survey should be completed by your program’s data lead, director, or designated point of contact.</p>
+
+  <h2>SECTION 1 — Program Information</h2>
+  <div class="row">
+    <label>Program Name<br><input type="text" name="program_name" required></label>
+    <label>County<br><input type="text" name="county" required></label>
+    <label>Name &amp; Title of Person Completing the Survey<br><input type="text" name="name_title" required></label>
+    <label>Email Address<br><input type="email" name="email_address" required></label>
+  </div>
+
+  <fieldset>
+    <legend>Systems used for collecting participant data (select all that apply)</legend>
+    <label><input type="checkbox" name="systems_used" value="ETO"> Efforts to Outcomes (ETO)</label><br>
+    <label><input type="checkbox" name="systems_used" value="Apricot"> Apricot</label><br>
+    <label><input type="checkbox" name="systems_used" value="Penelope"> Penelope</label><br>
+    <label><input type="checkbox" name="systems_used" value="Google Forms"> Google Forms</label><br>
+    <label><input type="checkbox" name="systems_used" value="Spreadsheets"> Spreadsheets (Excel/Sheets)</label><br>
+    <label><input type="checkbox" name="systems_used" value="Paper-based intake"> Paper-based intake</label><br>
+    <label>Other (please specify)<br><input type="text" name="systems_other"></label>
+  </fieldset>
+
+  <h2>SECTION 2 — What Data Do You Currently Collect?</h2>
+  <p>For each item, select one: A = Yes, we collect this · B = We collect something similar · C = No, we do not collect this · D = We want help collecting this</p>
+
+  <fieldset>
+    <legend>Demographic Data</legend>
+
+    <div class="matrix-item">
+      <span class="matrix-label">Race/Ethnicity</span>
+      <label><input type="radio" name="dem_race" value="A" required> A</label>
+      <label><input type="radio" name="dem_race" value="B"> B</label>
+      <label><input type="radio" name="dem_race" value="C"> C</label>
+      <label><input type="radio" name="dem_race" value="D"> D</label>
+    </div>
+    <div class="matrix-item">
+      <span class="matrix-label">Gender Identity</span>
+      <label><input type="radio" name="dem_gender" value="A" required> A</label>
+      <label><input type="radio" name="dem_gender" value="B"> B</label>
+      <label><input type="radio" name="dem_gender" value="C"> C</label>
+      <label><input type="radio" name="dem_gender" value="D"> D</label>
+    </div>
+    <div class="matrix-item">
+      <span class="matrix-label">Pronouns</span>
+      <label><input type="radio" name="dem_pronouns" value="A" required> A</label>
+      <label><input type="radio" name="dem_pronouns" value="B"> B</label>
+      <label><input type="radio" name="dem_pronouns" value="C"> C</label>
+      <label><input type="radio" name="dem_pronouns" value="D"> D</label>
+    </div>
+    <div class="matrix-item">
+      <span class="matrix-label">Sexual Orientation (optional)</span>
+      <label><input type="radio" name="dem_orientation" value="A" required> A</label>
+      <label><input type="radio" name="dem_orientation" value="B"> B</label>
+      <label><input type="radio" name="dem_orientation" value="C"> C</label>
+      <label><input type="radio" name="dem_orientation" value="D"> D</label>
+    </div>
+    <div class="matrix-item">
+      <span class="matrix-label">Date of Birth</span>
+      <label><input type="radio" name="dem_dob" value="A" required> A</label>
+      <label><input type="radio" name="dem_dob" value="B"> B</label>
+      <label><input type="radio" name="dem_dob" value="C"> C</label>
+      <label><input type="radio" name="dem_dob" value="D"> D</label>
+    </div>
+    <div class="matrix-item">
+      <span class="matrix-label">Foster Care History</span>
+      <label><input type="radio" name="dem_foster" value="A" required> A</label>
+      <label><input type="radio" name="dem_foster" value="B"> B</label>
+      <label><input type="radio" name="dem_foster" value="C"> C</label>
+      <label><input type="radio" name="dem_foster" value="D"> D</label>
+    </div>
+    <div class="matrix-item">
+      <span class="matrix-label">LGBTQ+ Identification (optional)</span>
+      <label><input type="radio" name="dem_lgbtq" value="A" required> A</label>
+      <label><input type="radio" name="dem_lgbtq" value="B"> B</label>
+      <label><input type="radio" name="dem_lgbtq" value="C"> C</label>
+      <label><input type="radio" name="dem_lgbtq" value="D"> D</label>
+    </div>
+    <div class="matrix-item">
+      <span class="matrix-label">Veteran Status</span>
+      <label><input type="radio" name="dem_veteran" value="A" required> A</label>
+      <label><input type="radio" name="dem_veteran" value="B"> B</label>
+      <label><input type="radio" name="dem_veteran" value="C"> C</label>
+      <label><input type="radio" name="dem_veteran" value="D"> D</label>
+    </div>
+    <div class="matrix-item">
+      <span class="matrix-label">Primary Language</span>
+      <label><input type="radio" name="dem_language" value="A" required> A</label>
+      <label><input type="radio" name="dem_language" value="B"> B</label>
+      <label><input type="radio" name="dem_language" value="C"> C</label>
+      <label><input type="radio" name="dem_language" value="D"> D</label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Household &amp; Income</legend>
+    <div class="matrix-item"><span class="matrix-label">Annual Household Income</span>
+      <label><input type="radio" name="hh_income" value="A" required> A</label>
+      <label><input type="radio" name="hh_income" value="B"> B</label>
+      <label><input type="radio" name="hh_income" value="C"> C</label>
+      <label><input type="radio" name="hh_income" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Household Size</span>
+      <label><input type="radio" name="hh_size" value="A" required> A</label>
+      <label><input type="radio" name="hh_size" value="B"> B</label>
+      <label><input type="radio" name="hh_size" value="C"> C</label>
+      <label><input type="radio" name="hh_size" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Number of Dependents</span>
+      <label><input type="radio" name="hh_dependents" value="A" required> A</label>
+      <label><input type="radio" name="hh_dependents" value="B"> B</label>
+      <label><input type="radio" name="hh_dependents" value="C"> C</label>
+      <label><input type="radio" name="hh_dependents" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Income Source(s)</span>
+      <label><input type="radio" name="hh_sources" value="A" required> A</label>
+      <label><input type="radio" name="hh_sources" value="B"> B</label>
+      <label><input type="radio" name="hh_sources" value="C"> C</label>
+      <label><input type="radio" name="hh_sources" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Public Benefits (CalFresh, CalWORKs, SSI, etc.)</span>
+      <label><input type="radio" name="hh_benefits" value="A" required> A</label>
+      <label><input type="radio" name="hh_benefits" value="B"> B</label>
+      <label><input type="radio" name="hh_benefits" value="C"> C</label>
+      <label><input type="radio" name="hh_benefits" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Employment Status at Intake</span>
+      <label><input type="radio" name="hh_employment" value="A" required> A</label>
+      <label><input type="radio" name="hh_employment" value="B"> B</label>
+      <label><input type="radio" name="hh_employment" value="C"> C</label>
+      <label><input type="radio" name="hh_employment" value="D"> D</label></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Housing Status</legend>
+    <div class="matrix-item"><span class="matrix-label">HUD Homeless Categories</span>
+      <label><input type="radio" name="housing_hud" value="A" required> A</label>
+      <label><input type="radio" name="housing_hud" value="B"> B</label>
+      <label><input type="radio" name="housing_hud" value="C"> C</label>
+      <label><input type="radio" name="housing_hud" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Housing stability (30/60/90 days)</span>
+      <label><input type="radio" name="housing_stability" value="A" required> A</label>
+      <label><input type="radio" name="housing_stability" value="B"> B</label>
+      <label><input type="radio" name="housing_stability" value="C"> C</label>
+      <label><input type="radio" name="housing_stability" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">At risk of homelessness</span>
+      <label><input type="radio" name="housing_risk" value="A" required> A</label>
+      <label><input type="radio" name="housing_risk" value="B"> B</label>
+      <label><input type="radio" name="housing_risk" value="C"> C</label>
+      <label><input type="radio" name="housing_risk" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Doubling-up with family/friends</span>
+      <label><input type="radio" name="housing_doubling" value="A" required> A</label>
+      <label><input type="radio" name="housing_doubling" value="B"> B</label>
+      <label><input type="radio" name="housing_doubling" value="C"> C</label>
+      <label><input type="radio" name="housing_doubling" value="D"> D</label></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Justice Involvement</legend>
+    <div class="matrix-item"><span class="matrix-label">Juvenile justice involvement</span>
+      <label><input type="radio" name="justice_juvenile" value="A" required> A</label>
+      <label><input type="radio" name="justice_juvenile" value="B"> B</label>
+      <label><input type="radio" name="justice_juvenile" value="C"> C</label>
+      <label><input type="radio" name="justice_juvenile" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Probation/parole (current)</span>
+      <label><input type="radio" name="justice_probation" value="A" required> A</label>
+      <label><input type="radio" name="justice_probation" value="B"> B</label>
+      <label><input type="radio" name="justice_probation" value="C"> C</label>
+      <label><input type="radio" name="justice_probation" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Arrest history</span>
+      <label><input type="radio" name="justice_arrest" value="A" required> A</label>
+      <label><input type="radio" name="justice_arrest" value="B"> B</label>
+      <label><input type="radio" name="justice_arrest" value="C"> C</label>
+      <label><input type="radio" name="justice_arrest" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Open court cases</span>
+      <label><input type="radio" name="justice_court" value="A" required> A</label>
+      <label><input type="radio" name="justice_court" value="B"> B</label>
+      <label><input type="radio" name="justice_court" value="C"> C</label>
+      <label><input type="radio" name="justice_court" value="D"> D</label></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Education</legend>
+    <div class="matrix-item"><span class="matrix-label">Highest grade completed</span>
+      <label><input type="radio" name="edu_highestgrade" value="A" required> A</label>
+      <label><input type="radio" name="edu_highestgrade" value="B"> B</label>
+      <label><input type="radio" name="edu_highestgrade" value="C"> C</label>
+      <label><input type="radio" name="edu_highestgrade" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">High school status (dropout, credit-deficient, HS graduate)</span>
+      <label><input type="radio" name="edu_hsstatus" value="A" required> A</label>
+      <label><input type="radio" name="edu_hsstatus" value="B"> B</label>
+      <label><input type="radio" name="edu_hsstatus" value="C"> C</label>
+      <label><input type="radio" name="edu_hsstatus" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">IEP/504 status</span>
+      <label><input type="radio" name="edu_iep504" value="A" required> A</label>
+      <label><input type="radio" name="edu_iep504" value="B"> B</label>
+      <label><input type="radio" name="edu_iep504" value="C"> C</label>
+      <label><input type="radio" name="edu_iep504" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">CASAS baseline scores (reading/math)</span>
+      <label><input type="radio" name="edu_casas" value="A" required> A</label>
+      <label><input type="radio" name="edu_casas" value="B"> B</label>
+      <label><input type="radio" name="edu_casas" value="C"> C</label>
+      <label><input type="radio" name="edu_casas" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Current enrollment status</span>
+      <label><input type="radio" name="edu_enrollment" value="A" required> A</label>
+      <label><input type="radio" name="edu_enrollment" value="B"> B</label>
+      <label><input type="radio" name="edu_enrollment" value="C"> C</label>
+      <label><input type="radio" name="edu_enrollment" value="D"> D</label></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Workforce Development</legend>
+    <div class="matrix-item"><span class="matrix-label">Training track (Construction, CAMT, Culinary, etc.)</span>
+      <label><input type="radio" name="wf_track" value="A" required> A</label>
+      <label><input type="radio" name="wf_track" value="B"> B</label>
+      <label><input type="radio" name="wf_track" value="C"> C</label>
+      <label><input type="radio" name="wf_track" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Credential enrollment</span>
+      <label><input type="radio" name="wf_enroll" value="A" required> A</label>
+      <label><input type="radio" name="wf_enroll" value="B"> B</label>
+      <label><input type="radio" name="wf_enroll" value="C"> C</label>
+      <label><input type="radio" name="wf_enroll" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Credential completion</span>
+      <label><input type="radio" name="wf_complete" value="A" required> A</label>
+      <label><input type="radio" name="wf_complete" value="B"> B</label>
+      <label><input type="radio" name="wf_complete" value="C"> C</label>
+      <label><input type="radio" name="wf_complete" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">WEX/internship hours</span>
+      <label><input type="radio" name="wf_wex" value="A" required> A</label>
+      <label><input type="radio" name="wf_wex" value="B"> B</label>
+      <label><input type="radio" name="wf_wex" value="C"> C</label>
+      <label><input type="radio" name="wf_wex" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Employer (if applicable)</span>
+      <label><input type="radio" name="wf_employer" value="A" required> A</label>
+      <label><input type="radio" name="wf_employer" value="B"> B</label>
+      <label><input type="radio" name="wf_employer" value="C"> C</label>
+      <label><input type="radio" name="wf_employer" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Stipends issued</span>
+      <label><input type="radio" name="wf_stipends" value="A" required> A</label>
+      <label><input type="radio" name="wf_stipends" value="B"> B</label>
+      <label><input type="radio" name="wf_stipends" value="C"> C</label>
+      <label><input type="radio" name="wf_stipends" value="D"> D</label></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Postsecondary/Vocational Training</legend>
+    <div class="matrix-item"><span class="matrix-label">College enrollment</span>
+      <label><input type="radio" name="ps_college" value="A" required> A</label>
+      <label><input type="radio" name="ps_college" value="B"> B</label>
+      <label><input type="radio" name="ps_college" value="C"> C</label>
+      <label><input type="radio" name="ps_college" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Vocational program enrollment</span>
+      <label><input type="radio" name="ps_vocational" value="A" required> A</label>
+      <label><input type="radio" name="ps_vocational" value="B"> B</label>
+      <label><input type="radio" name="ps_vocational" value="C"> C</label>
+      <label><input type="radio" name="ps_vocational" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">FAFSA completion</span>
+      <label><input type="radio" name="ps_fafsa" value="A" required> A</label>
+      <label><input type="radio" name="ps_fafsa" value="B"> B</label>
+      <label><input type="radio" name="ps_fafsa" value="C"> C</label>
+      <label><input type="radio" name="ps_fafsa" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Pell/Cal Grant eligibility</span>
+      <label><input type="radio" name="ps_grants" value="A" required> A</label>
+      <label><input type="radio" name="ps_grants" value="B"> B</label>
+      <label><input type="radio" name="ps_grants" value="C"> C</label>
+      <label><input type="radio" name="ps_grants" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Persistence/retention tracking</span>
+      <label><input type="radio" name="ps_persistence" value="A" required> A</label>
+      <label><input type="radio" name="ps_persistence" value="B"> B</label>
+      <label><input type="radio" name="ps_persistence" value="C"> C</label>
+      <label><input type="radio" name="ps_persistence" value="D"> D</label></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Placement Outcomes</legend>
+    <div class="matrix-item"><span class="matrix-label">Employment placement</span>
+      <label><input type="radio" name="out_employment" value="A" required> A</label>
+      <label><input type="radio" name="out_employment" value="B"> B</label>
+      <label><input type="radio" name="out_employment" value="C"> C</label>
+      <label><input type="radio" name="out_employment" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Wage at placement</span>
+      <label><input type="radio" name="out_wage" value="A" required> A</label>
+      <label><input type="radio" name="out_wage" value="B"> B</label>
+      <label><input type="radio" name="out_wage" value="C"> C</label>
+      <label><input type="radio" name="out_wage" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Retention (30, 90, 180 days)</span>
+      <label><input type="radio" name="out_retention" value="A" required> A</label>
+      <label><input type="radio" name="out_retention" value="B"> B</label>
+      <label><input type="radio" name="out_retention" value="C"> C</label>
+      <label><input type="radio" name="out_retention" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Postsecondary persistence</span>
+      <label><input type="radio" name="out_persistence" value="A" required> A</label>
+      <label><input type="radio" name="out_persistence" value="B"> B</label>
+      <label><input type="radio" name="out_persistence" value="C"> C</label>
+      <label><input type="radio" name="out_persistence" value="D"> D</label></div>
+    <div class="matrix-item"><span class="matrix-label">Housing stability at exit</span>
+      <label><input type="radio" name="out_housing" value="A" required> A</label>
+      <label><input type="radio" name="out_housing" value="B"> B</label>
+      <label><input type="radio" name="out_housing" value="C"> C</label>
+      <label><input type="radio" name="out_housing" value="D"> D</label></div>
+  </fieldset>
+
+  <h2>SECTION 3 — Data Definitions &amp; Gaps</h2>
+  <label>Which categories or specific data elements do you find most difficult to collect consistently?<br>
+    <textarea name="gaps_difficult" rows="4"></textarea></label>
+  <label>Which terms or definitions should be standardized Collaborative-wide (e.g., 'placement', 'completion', 'homeless')?<br>
+    <textarea name="gaps_definitions" rows="4"></textarea></label>
+  <label>What data feels unnecessary, duplicative, or burdensome for your staff or participants?<br>
+    <textarea name="gaps_unnecessary" rows="4"></textarea></label>
+  <label>What data elements do you believe should be mandatory for all YouthBuild programs in Southern California?<br>
+    <textarea name="gaps_mandatory" rows="4"></textarea></label>
+
+  <h2>SECTION 4 — Equity, Capacity &amp; Barriers</h2>
+  <fieldset>
+    <legend>Staff training on trauma-informed and culturally responsive data collection</legend>
+    <label><input type="radio" name="training_status" value="Yes" required> Yes</label>
+    <label><input type="radio" name="training_status" value="No"> No</label>
+    <label><input type="radio" name="training_status" value="Somewhat"> Somewhat</label>
+  </fieldset>
+  <label>Do youth ever express discomfort with specific intake questions? If yes, which ones and why?<br>
+    <textarea name="equity_discomfort" rows="4"></textarea></label>
+  <label>Are there language-access issues at your site (e.g., need for forms in Spanish or other languages)?<br>
+    <textarea name="equity_language" rows="4"></textarea></label>
+  <label>What types of technical assistance or tools would help you collect data more effectively (e.g., templates, trainings, shared forms)?<br>
+    <textarea name="equity_tools" rows="4"></textarea></label>
+  <label>Do you have concerns about privacy, confidentiality, or data-sharing (within the Collaborative or with funders)? Please describe.<br>
+    <textarea name="equity_privacy" rows="4"></textarea></label>
+
+  <h2>SECTION 5 — Final Recommendations</h2>
+  <label>What should the new standardized regional intake absolutely include?<br>
+    <textarea name="final_include" rows="4"></textarea></label>
+  <label>What should the Collaborative avoid including in the standardized intake or outcomes tools?<br>
+    <textarea name="final_avoid" rows="4"></textarea></label>
+  <label>Please share any additional suggestions, questions, or concerns related to data and evaluation.<br>
+    <textarea name="final_other" rows="4"></textarea></label>
+
+  <p><em>Note: This static HTML is intended for Jotform's "Import From a web page" tool.</em></p>
+</body>
+</html>
